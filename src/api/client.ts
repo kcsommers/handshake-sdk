@@ -6,21 +6,31 @@ import axios, {
 } from "axios";
 import { ApiError } from "./api.types";
 
+type HandshakeClientOptions = {
+  token: string;
+  baseURL?: string;
+  mock?: boolean;
+};
+
 class HandshakeClient {
   private client: AxiosInstance;
   private readonly API_VERSION = "v1";
+  public mock: boolean;
 
-  constructor(
-    private apiToken: string,
-    private baseURL: string = "https://api.joinhandshake.com",
-  ) {
+  constructor({
+    token,
+    baseURL = "https://api.joinhandshake.com",
+    mock = false,
+  }: HandshakeClientOptions) {
     this.client = axios.create({
-      baseURL: `${this.baseURL}/${this.API_VERSION}`,
+      baseURL: `${baseURL}/${this.API_VERSION}`,
       headers: {
-        Authorization: `Bearer ${this.apiToken}`,
+        Authorization: `Bearer ${token}`,
         "Content-Type": "application/json",
       },
     });
+
+    this.mock = mock;
 
     this.client.interceptors.response.use(
       this.handleSuccessResponse,
@@ -81,4 +91,4 @@ class HandshakeClient {
   }
 }
 
-export { HandshakeClient };
+export { HandshakeClient, type HandshakeClientOptions };
