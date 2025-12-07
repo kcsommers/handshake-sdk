@@ -14,4 +14,4 @@ type Collection = {
   updated_at: string;
 };
 
-export { Collection };
+export type { Collection };

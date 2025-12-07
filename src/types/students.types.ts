@@ -67,4 +67,4 @@ type StudentSkill = {
   updated_at: string;
 };
 
-export { Student, StudentInterest, StudentLabel, StudentSkill };
+export type { Student, StudentInterest, StudentLabel, StudentSkill };

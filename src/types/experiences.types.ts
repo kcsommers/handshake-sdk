@@ -12,4 +12,4 @@ type Experience = {
   updated_at: string;
 };
 
-export { Experience };
+export type { Experience };

@@ -86,10 +86,10 @@ type CareerFairSession = {
   updated_at: string;
 };
 
-export {
-    CareerCluster,
-    CareerFair,
-    CareerFairAttendance,
-    CareerFairEmployerEngagement,
-    CareerFairSession,
+export type {
+  CareerCluster,
+  CareerFair,
+  CareerFairAttendance,
+  CareerFairEmployerEngagement,
+  CareerFairSession,
 };

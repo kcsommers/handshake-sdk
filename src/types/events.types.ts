@@ -69,4 +69,4 @@ type EventLabel = {
   updated_at: string;
 };
 
-export { Event, EventAttendance, EventEmployerEngagement, EventLabel };
+export type { Event, EventAttendance, EventEmployerEngagement, EventLabel };

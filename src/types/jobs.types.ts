@@ -93,4 +93,10 @@ type JobRoleGroup = {
   updated_at: string;
 };
 
-export { Job, JobLabel, JobStudentQualification, JobLocation, JobRoleGroup };
+export type {
+  Job,
+  JobLabel,
+  JobStudentQualification,
+  JobLocation,
+  JobRoleGroup,
+};

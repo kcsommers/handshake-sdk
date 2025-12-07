@@ -17,4 +17,4 @@ type Contact = {
   updated_at: string;
 };
 
-export { Contact };
+export type { Contact };

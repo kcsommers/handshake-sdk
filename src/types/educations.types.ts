@@ -18,4 +18,4 @@ type Education = {
   updated_at: string;
 };
 
-export { Education };
+export type { Education };

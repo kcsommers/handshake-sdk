@@ -19,4 +19,4 @@ type Posting = {
   updated_at: string;
 };
 
-export { Posting };
+export type { Posting };

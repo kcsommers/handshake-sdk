@@ -1,6 +1,6 @@
-import { HandshakeClient } from './client';
-import { PagedResponse } from './api.types';
-import { Employer } from '../types/employers.types';
+import { Employer } from "../types/employers.types";
+import { PagedResponse } from "./api.types";
+import { HandshakeClient } from "./client";
 
 class Employers extends HandshakeClient {
   /**
@@ -8,7 +8,7 @@ class Employers extends HandshakeClient {
    * @returns A PagedResponse containing a list of employers
    */
   public listEmployers(): Promise<PagedResponse<Employer>> {
-    return this.get<PagedResponse<Employer>>('/employers');
+    return this.get<PagedResponse<Employer>>("/employers");
   }
 }
 

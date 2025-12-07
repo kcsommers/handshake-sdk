@@ -1,7 +1,7 @@
-import { HandshakeClient } from './api/client';
-import { Students } from './api/students';
-import { Jobs } from './api/jobs';
-import { Employers } from './api/employers';
+import { HandshakeClient } from "./api/client";
+import { Employers } from "./api/employers";
+import { Jobs } from "./api/jobs";
+import { Students } from "./api/students";
 
 class Handshake {
   public students: Students;

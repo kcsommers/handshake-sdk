@@ -5,4 +5,4 @@ type Healthcheck = {
   timestamp: string;
 };
 
-export { Healthcheck };
+export type { Healthcheck };

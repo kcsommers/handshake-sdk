@@ -38,4 +38,4 @@ type InterviewScheduleSlot = {
   updated_at: string;
 };
 
-export { InterviewSchedule, InterviewScheduleSlot };
+export type { InterviewSchedule, InterviewScheduleSlot };

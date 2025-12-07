@@ -59,4 +59,4 @@ type SurveyResponse = {
   updated_at: string;
 };
 
-export { FirstDestinationResponse, Survey, SurveyResponse };
+export type { FirstDestinationResponse, Survey, SurveyResponse };

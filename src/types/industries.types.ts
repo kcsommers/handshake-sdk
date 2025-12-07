@@ -6,4 +6,4 @@ type Industry = {
   updated_at: string;
 };
 
-export { Industry };
+export type { Industry };

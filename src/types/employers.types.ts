@@ -34,4 +34,4 @@ type EmployerLabel = {
   updated_at: string;
 };
 
-export { Employer, EmployerLabel };
+export type { Employer, EmployerLabel };

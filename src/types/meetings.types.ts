@@ -24,4 +24,4 @@ type Meeting = {
   updated_at: string;
 };
 
-export { Meeting };
+export type { Meeting };

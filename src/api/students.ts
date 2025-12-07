@@ -1,6 +1,6 @@
-import { HandshakeClient } from './client';
-import { PagedResponse } from './api.types';
-import { Student } from '../types/students.types';
+import { Student } from "../types/students.types";
+import { PagedResponse } from "./api.types";
+import { HandshakeClient } from "./client";
 
 class Students extends HandshakeClient {
   /**
@@ -8,7 +8,7 @@ class Students extends HandshakeClient {
    * @returns A PagedResponse containing a list of students
    */
   public listStudents(): Promise<PagedResponse<Student>> {
-    return this.get<PagedResponse<Student>>('/students');
+    return this.get<PagedResponse<Student>>("/students");
   }
 }
 
