@@ -21,7 +21,6 @@
     "axios": "^1.13.2"
   },
   "devDependencies": {
-    "@faker-js/faker": "^10.1.0",
     "@kcsommers/web-tooling": "^1.0.0",
     "@types/node": "^24.10.1",
     "@typescript-eslint/eslint-plugin": "^8.32.0",

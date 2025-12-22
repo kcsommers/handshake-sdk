@@ -1,7 +1,10 @@
 {
   "extends": "@kcsommers/web-tooling/typescript",
   "compilerOptions": {
-    "baseUrl": "."
+    "baseUrl": ".",
+    "paths": {
+      "~/*": ["src/*"]
+    }
   },
   "include": ["src/**/*.ts", "eslint.config.ts"]
 }
