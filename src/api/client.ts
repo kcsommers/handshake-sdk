@@ -52,15 +52,6 @@ class HandshakeClient {
         detail: (error.response.data as any).message || error.message,
       };
       return Promise.reject(apiError);
-    } else if (error.request) {
-      // The request was made but no response was received
-      const apiError: ApiError = {
-        status: "NETWORK_ERROR",
-        code: error.code || "NETWORK_ERROR",
-        detail:
-          "No response received from the server. Please check your internet connection.",
-      };
-      return Promise.reject(apiError);
     } else {
       // Something happened in setting up the request that triggered an Error
       const apiError: ApiError = {
