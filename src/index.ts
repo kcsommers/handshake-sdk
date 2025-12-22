@@ -7,10 +7,10 @@ class HandshakeSDK {
   public jobs: Jobs;
   public employers: Employers;
 
-  constructor(apiToken: string, baseURL?: string, mock: boolean = false) {
-    this.students = new Students(apiToken, baseURL, mock);
-    this.jobs = new Jobs(apiToken, baseURL, mock);
-    this.employers = new Employers(apiToken, baseURL, mock);
+  constructor(apiToken: string, baseURL: string) {
+    this.students = new Students({ token: apiToken, baseURL });
+    this.jobs = new Jobs({ token: apiToken, baseURL });
+    this.employers = new Employers({ token: apiToken, baseURL });
   }
 }
 

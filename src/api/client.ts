@@ -8,20 +8,22 @@ import { ApiError } from "./api.types";
 
 type HandshakeClientOptions = {
   token: string;
-  baseURL?: string;
-  mock?: boolean;
+  baseURL: string;
 };
 
 class HandshakeClient {
   private client: AxiosInstance;
   private readonly API_VERSION = "v1";
-  public mock: boolean;
 
-  constructor({
-    token,
-    baseURL = "https://api.joinhandshake.com",
-    mock = false,
-  }: HandshakeClientOptions) {
+  constructor({ token, baseURL }: HandshakeClientOptions) {
+    if (!token) {
+      throw new Error("Token is required");
+    }
+
+    if (!baseURL) {
+      throw new Error("Base URL is required");
+    }
+
     this.client = axios.create({
       baseURL: `${baseURL}/${this.API_VERSION}`,
       headers: {
@@ -29,8 +31,6 @@ class HandshakeClient {
         "Content-Type": "application/json",
       },
     });
-
-    this.mock = mock;
 
     this.client.interceptors.response.use(
       this.handleSuccessResponse,
